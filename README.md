@@ -17,9 +17,9 @@ Building needs `clang`, `bpftool` and the libbpf headers. Shipped builds use bpf
 
 Each shipped build of the Easy Anti-Cheat Linux client names, in its third-party notices, the commit here that its bundled eBPF program was built from. This section maps those commits to tags, so the source matching a given release can be found without reading the notices file.
 
-| Tag | Commit | First shipped |
-|-----|--------|---------------|
-| _none yet_ | | |
+| Tag    | Commit  | First shipped |
+|--------|---------|---------------|
+| v0.1.0 | 4cceae9 | 2026-12-02    |
 
 ## Contributions
 
